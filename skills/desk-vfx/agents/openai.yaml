@@ -1,0 +1,4 @@
+interface:
+  display_name: "桌上奇境 · Desk VFX"
+  short_description: "跟踪实拍桌面，合成枯木逢春、桌下城市和桌下有鲸三种三维特效"
+  default_prompt: "请用 $desk-vfx 把我的桌面视频做成《桌下有鲸》，先检查跟踪并生成预览。"
