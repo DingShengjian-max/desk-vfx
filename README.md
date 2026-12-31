@@ -8,6 +8,17 @@
 
 [下载 Skill 压缩包](https://github.com/DingShengjian-max/desk-vfx/releases/latest/download/desk-vfx.zip) · [下载 15 秒实拍演示](https://github.com/DingShengjian-max/desk-vfx/releases/latest/download/desk-vfx-demo.mp4) · [查看原片参数](skills/desk-vfx/references/original.md) · [排查问题](skills/desk-vfx/references/troubleshooting.md)
 
+## 只想做《我的桌子被拉开了》？
+
+[复制这期的四段对话](docs/zipper-city.md) · [下载城市专用 Skill](https://github.com/DingShengjian-max/desk-vfx/releases/download/city-v1.0.0/zipper-city.zip)
+
+也可以把这段话和下面的链接一起发给能在本地运行命令的 AI 助手。
+
+```text
+去 GitHub 下载这个 Skill，解压到当前工作区。读一下 zipper-city/SKILL.md，帮我看看这台电脑能不能跑。缺什么、怎么装，先告诉我。
+https://github.com/DingShengjian-max/desk-vfx/releases/download/city-v1.0.0/zipper-city.zip
+```
+
 ## 我能用它做什么
 
 | 效果 | 画面 | 最应该检查的细节 |

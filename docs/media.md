@@ -2,6 +2,6 @@
 
 本项目中的程序、着色器和文字文档适用根目录的 [MIT 许可](../LICENSE)。
 
-`skills/desk-vfx/references/example.jpg` 和发布页的 `desk-vfx-demo.mp4` 展示作者自己的桌面实拍及合成结果。示例供观看和学习，媒体权利归原作者所有，未按 MIT 协议授权。请勿将示例画面作为素材另行分发、用于训练或用于商业推广。如有转载需求，请先联系作者。
+`skills/desk-vfx/references/example.jpg`、`docs/zipper-city.jpg`、`docs/zipper-city-fix.jpg` 和发布页的 `desk-vfx-demo.mp4` 展示作者自己的桌面实拍及合成结果。示例供观看和学习，媒体权利归原作者所有，未按 MIT 协议授权。请勿将示例画面作为素材另行分发、用于训练或用于商业推广。如有转载需求，请先联系作者。
 
 项目不收集用户输入。使用自己的实拍时，请先确认自己有权使用相关画面和声音。发布前检查电脑屏幕、文件、快递标签、周围人的声音及视频元数据。

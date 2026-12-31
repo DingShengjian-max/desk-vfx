@@ -1,0 +1,4 @@
+interface:
+  display_name: "我的桌子被拉开了"
+  short_description: "让拉链在实拍桌面上打开一座小城，先看六帧预览，再调整构图和导出"
+  default_prompt: "用 $zipper-city 给我的桌面视频加一条从左往右拉开的拉链，先给我看六帧预览。"
